@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cumilla Polytecnic Institue</title>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     
+      <!-- fontawsome cdn -->
+
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <!-- google-font -->
+
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+  <!-- Navber starts here -->
+    <div class="flex justify-between items-center w-[90%] mx-auto mt-5 relative">
+
+  <!-- Logo -->
+  <div>
+    <img class="w-[50px] rounded-full" src="img/cpi.jpg" alt="Logo">
+  </div>
+
+  <!-- Large screen menu -->
+  <div class="hidden sm:flex space-x-8 font-bold">
+    <a href="index.html" class="hover:text-green-700">Home</a>
+    <a href="Others-pages/About/about.html" class="hover:text-green-700">About us</a>
+    <a href="Others-pages/Result/result.html" 
+    class="hover:text-green-700">Result</a>
+    <a href="Others-pages/Gallery/gallery.html" class="hover:text-green-700">Gallery</a>
+    <a href="Others-pages/Contact/contact.html" class="hover:text-green-700">Contact us</a>
+  </div>
+
+  <!-- Small screen menu -->
+  <div class="sm:hidden relative">
+    <input type="checkbox" id="menuToggle" class="hidden peer">
+    <label for="menuToggle" class="cursor-pointer text-2xl">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+
+    <div class="hidden peer-checked:flex flex-col absolute top-10 right-0 bg-white shadow-2xl shadow-black rounded-lg p-4 space-y-3 font-bold w-40">
+      <a href="#" class="hover:text-green-700 border-2 text-center rounded">Home</a>
+      <a href="Others-pages/About/about.html" class="hover:text-green-700 border-2 text-center rounded">About us</a>
+      <a href="Others-pages/Result/result.html" class="hover:text-green-700 border-2 text-center rounded">Result</a>
+      <a href="Others-pages/Gallery/gallery.html" class="hover:text-green-700 border-2 text-center rounded">Gallery</a>
+      <a href="Others-pages/Contact/index.html" class="hover:text-green-700 border-2 text-center rounded">Contact us</a>
+    </div>
+  </div>
+
+</div>
+
+
+
+
+    <!-- Banner starts here -->
+    <div class=" w-[80%] mx-auto p-5 mt-8 flex justify-between flex-col sm:flex-row">
+        <div class="">
+            <h1 class="uppercase text-5xl text-yellow-600"><span class=" text-green-800 font-[Bebas_Neue]"> Cumilla Polytecnic </span><br/> Institue</h1>
+            <p class="mt-8">Kotbari, Cumilla </p>
+            <a href="Others-pages/About/about.html">
+              <button class="border-2 w-[170px] h-[60px] bg-linear-to-b from-[#A4BC4C] to-[#85A019] rounded-lg text-white mt-17 cursor-pointer hover:scale-105 transform transition"><i class="fa-solid "></i>More About >> </button>
+            </a>
+            
+        </div>
+        <div class="">
+            <img class=" w-[300px] mt-10 rounded-md " src="img/campus.png" alt="">
+        </div>
+    </div>
+<!-- Banner ends here -->
+
+
+
+<!-- img section starts here -->
+ <!-- Section title -->
+  <div class="text-center mt-10">
+    <h1 class="font-[Bebas_Neue] text-4xl text-yellow-600">Campus view</h1>
+  </div>
+
+  <!-- Slider container -->
+  <div class="w-full max-w-4xl h-[250px] sm:h-[300px] md:h-[400px] mx-auto mt-10 relative overflow-hidden rounded-md">
+
+   <!-- Title + Logo overlay -->
+<div class="absolute top-4 left-4 z-10 flex items-center gap-3  bg-opacity-40 px-5 py-2 rounded ">
+  <img src="img/cpi.jpg" alt="logo" class="w-10 h-10 object-contain rounded-full">
+  <span class="text-green-800 text-3xl font-bold">Our Campus</span>
+</div>
+
+    <!-- Images container -->
+    <div class="flex w-[300%] h-full animate-slide">
+      <img src="img/WhatsApp Image .jpg" class="w-full h-full object-cover" alt="">
+      <img src="img/whatsapp-img.jpg" class="w-full h-full object-cover" alt="">
+      <img src="img/WhatsAppimg.jpg" class="w-full h-full object-cover" alt="">
+    </div>
+
+  </div>
+
+  <style>
+    @keyframes slide {
+      0%   { transform: translateX(0%); }
+      20%  { transform: translateX(0%); }
+      25%  { transform: translateX(-33.33%); }
+      45%  { transform: translateX(-33.33%); }
+      50%  { transform: translateX(-66.66%); }
+      70%  { transform: translateX(-66.66%); }
+      75%  { transform: translateX(0%); }
+      95%  { transform: translateX(0%); }
+    }
+
+    .animate-slide {
+      animation: slide 10s infinite;
+      transition: transform 0.7s ease-in-out;
+    }
+  </style>
+<!-- img section ends here -->
+
+
+
+
+<!-- Department start here -->
+ <div>
+    <h1 class=" font-[Bebas_Neue] text-4xl text-center mt-25 text-yellow-600" >Technical Departments</h1>
+ </div>
+
+
+<div class=" mt-15 mb-24 flex flex-wrap justify-center gap-6 mt-10">
+
+  <!-- Computer Department -->
+  <div class="w-[300px] h-[200px] shadow-green-500  bg-green-800 rounded-lg flex flex-col items-center justify-center shadow-lg hover:scale-105 transform transition">
+    <img src="img/IMG-20251014-WA0001[1].jpg" alt="Computer Logo" class="w-16 h-16 mb-2 rounded-lg ">
+    <h3 class="text-white text-lg font-bold">Computer Department</h3>
+  </div>
+
+  <!-- Electrical Department -->
+  <div class="w-[300px] h-[200px] shadow-green-500 bg-green-800 rounded-lg flex flex-col items-center justify-center shadow-lg hover:scale-105 transform transition ">
+    <img src="img/IMG-20251014-WA0002[1].jpg" alt="Electrical Logo" class="w-16 h-16 mb-2 rounded-lg ">
+    <h3 class="text-white text-lg font-bold">Electrical Department</h3>
+  </div>
+
+  <!-- Mechanical Department -->
+  <div class="w-[300px] h-[200px] shadow-green-500 bg-green-800 rounded-lg flex flex-col items-center justify-center shadow-lg hover:scale-105 transform transition ">
+    <img src="img/mechanical.png" alt="Mechanical Logo" class="w-16 h-16 mb-2 rounded-lg ">
+    <h3 class="text-white text-lg font-bold">Mechanical Department</h3>
+  </div>
+
+  <!-- Civil Department -->
+  <div class="w-[300px] h-[200px] shadow-green-500 bg-green-800 rounded-lg flex flex-col items-center justify-center shadow-lg hover:scale-105 transform transition ">
+    <img src="img/civil.jpg" alt="Civil Logo" class="w-16 h-16 mb-2 rounded-lg ">
+    <h3 class="text-white text-lg font-bold">Civil Department</h3>
+  </div>
+
+  <!-- Power Department -->
+  <div class="w-[300px] h-[200px] shadow-green-500 bg-green-800 rounded-lg flex flex-col items-center justify-center shadow-lg hover:scale-105 transform transition ">
+    <img src="img/power.png" alt="Power Logo" class="w-16 h-16 mb-2 rounded-lg ">
+    <h3 class="text-white text-lg font-bold">Power Department</h3>
+  </div>
+
+  <!-- Electronics Department -->
+  <div class="w-[300px] h-[200px] shadow-green-500 bg-green-800 rounded-lg flex flex-col items-center justify-center shadow-lg hover:scale-105 transform transition ">
+    <img src="img/electronics.jpg" alt="Electronics Logo" class="w-16 h-16 mb-2 rounded-lg ">
+    <h3 class="text-white text-lg font-bold">Electronics Department</h3>
+  </div>
+
+</div>
+
+<!-- Department end here -->
+
+<!-- Notice & Info Section with Sidebar -->
+<section class="w-full bg-slate-100 py-12 font-poppins mt-20 mb-20">
+
+  <div class="w-11/12 md:w-4/5 mx-auto flex flex-col lg:flex-row gap-8">
+
+    <!-- 🔹 LEFT SIDE: NOTICE & INFO -->
+    <div class="flex-1 flex flex-col gap-12">
+
+      <!-- Notice Box -->
+      <div class="bg-gradient-to-r from-slate-200 to-slate-300 text-yellow-800 rounded-lg shadow-lg p-6">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-3 flex items-center justify-start gap-2">
+          <span>Notice Board</span>
+        </h2>
+
+        <ul class="list-disc pl-6 text-black space-y-2">
+          <li class="font-semibold">Result Publication:</li>
+          <ol>
+            <li>
+              <span class="font-semibold">1.</span> The results of 1st, 3rd, 5th, 7th semester have been published on 26th October.
+            </li>
+            <div class="text-blue-700">
+              <u><a href="Others-pages/Result/result.html">See Result >></a></u>
+            </div>
+          </ol>
+
+          <li class="font-semibold">Exam Schedule:</li>
+          <ol>
+            <li><span class="font-semibold">1.</span> The mid-term exam is likely to start on 12th of next month.</li>
+            <li><span class="font-semibold">2.</span> The final exam is likely to be held on 4th of January.</li>
+
+          <div class="text-blue-700">
+              <u><a href="Others-pages/Result/result.html">See Routine >></a></u>
+            </div>
+
+          </ol>
+        </ul>
+      </div>
+
+      <!-- Info Section -->
+      <div class="flex flex-col md:flex-row items-start justify-start gap-8 bg-gradient-to-r from-slate-200 to-slate-300 p-10 rounded-lg shadow-lg">
+        <!-- Image -->
+        <div class="flex-shrink-0">
+          <img src="img/exm-holl.jpg" alt="section image" class="w-[300px] h-auto rounded-xl shadow-md object-cover" />
+        </div>
+
+        <!-- Text -->
+        <div class="flex-1 text-left mt-10">
+          <h3 class="text-green-800 text-2xl font-semibold mb-3">
+            Probable date of examination
+          </h3>
+          <p class="text-gray-700 text-base leading-relaxed">
+            The mid-term exam will be held on 12 November and the final exam will be held on 4th January.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🔸 RIGHT SIDE: SIDEBAR -->
+    <aside class="w-full lg:w-[280px] bg-gradient-to-b from-slate-200 to-slate-300 rounded-lg shadow-lg p-6">
+      
+      <div class="space-y-4">
+        <div class="border-3 rounded-lg border-slate-500 shadow-lg shadow-slate-600 ">
+          <img class="p-1" src="img/result-img.jpg" alt="">
+        </div>
+        <div class="bg-linear-to-b from-[#A4BC4C] to-[#85A019] text-white  cursor-pointer hover:scale-105 transform transition hover:text-green-700 rounded-md shadow p-2 text-center mb-35">
+          <h1><a href="Others-pages/Result/result.html">See Result</a></h1>
+        </div>
+        
+        <div class="border-3 rounded-lg border-slate-500 shadow-lg shadow-slate-600 ">
+          <img class="p-1" src="img/exam-routin.jpg" alt="">
+        </div>
+                <div class="bg-linear-to-b from-[#A4BC4C] to-[#85A019] text-white  cursor-pointer hover:scale-105 transform transition hover:text-green-700 rounded-md shadow p-2 text-center">
+          <h1><a href="Others-pages/Result/result.html">See Routine</a></h1>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+
+<section class="w-[90%] mx-auto mt-10 flex flex-col md:flex-row gap-6">
+
+  <!-- 🟢 LEFT SIDE: SLIDER -->
+  <div class="w-full md:w-2/3">
+    <div class="w-full h-[250px] sm:h-[300px] md:h-[400px] relative overflow-hidden rounded-md">
+      <!-- Images Container -->
+      <div class="flex w-[300%] h-full animate-slide">
+        <img src="img/WhatsApp Image .jpg" class="w-full h-full object-cover" alt="">
+        <img src="img/whatsapp-img.jpg" class="w-full h-full object-cover" alt="">
+        <img src="img/WhatsAppimg.jpg" class="w-full h-full object-cover" alt="">
+      </div>
+    </div>
+  </div>
+
+
+  
+  <!-- 🟠 RIGHT SIDE: SIDEBAR -->
+  <div class="w-full md:w-1/3 h-[400px] bg-green-900 text-white p-4 rounded-lg shadow-lg overflow-y-scroll">
+    <h3 class="text-xl font-bold mb-6 text-center border-b border-gray-300 pb-2">Departments Info</h3>
+
+    <!-- Computer Department -->
+    <div class="mb-5 border-l-4 border-yellow-400 pl-3">
+      <h4 class="text-lg font-semibold mb-1">💻 Computer Department</h4>
+      <p class="text-sm text-gray-200">এই বিভাগটি মূলত কম্পিউটার বিজ্ঞান (Computer Science), প্রোগ্রামিং, অ্যালগরিদম, এবং সফটওয়্যার ডেভেলপমেন্ট নিয়ে কাজ করে।</p>
+    </div>
+
+    <!-- Electrical Department -->
+    <div class="mb-5 border-l-4 border-yellow-400 pl-3">
+      <h4 class="text-lg font-semibold mb-1"> Electrical Department</h4>
+      <p class="text-sm text-gray-200">এটি বিদ্যুৎ, ইলেকট্রোম্যাগনেটিজম এবং এর ব্যবহারিক প্রয়োগ নিয়ে কাজ করে।</p>
+    </div>
+
+    <!-- Mechanical Department -->
+    <div class="mb-5 border-l-4 border-yellow-400 pl-3">
+      <h4 class="text-lg font-semibold mb-1">🔧 Mechanical Department</h4>
+      <p class="text-sm text-gray-200">এই বিভাগটি বল (Force), গতি, শক্তি (Energy) এবং পদার্থবিজ্ঞানের নীতিগুলি ব্যবহার করে মেশিন ও সিস্টেম ডিজাইন করে।</p>
+    </div>
+
+    <!-- Civil Department -->
+    <div class="mb-5 border-l-4 border-yellow-400 pl-3">
+      <h4 class="text-lg font-semibold mb-1">🏗️ Civil Department</h4>
+      <p class="text-sm text-gray-200">সিভিল ইঞ্জিনিয়ারিং হলো পরিকাঠামো (Infrastructure) ডিজাইন, নির্মাণ এবং রক্ষণাবেক্ষণের সাথে জড়িত সবচেয়ে প্রাচীন প্রকৌশল শাখা।</p>
+    </div>
+
+    <!-- Power Department -->
+    <div class="mb-5 border-l-4 border-yellow-400 pl-3">
+      <h4 class="text-lg font-semibold mb-1"> Power Department</h4>
+      <p class="text-sm text-gray-200">এই বিভাগটি প্রধানত বিদ্যুৎ উৎপাদন, সঞ্চালন (Transmission), এবং বিতরণ (Distribution) ব্যবস্থা নিয়ে আলোচনা করে।</p>
+    </div>
+
+    <!-- Electronics Department -->
+    <div class="mb-5 border-l-4 border-yellow-400 pl-3">
+      <h4 class="text-lg font-semibold mb-1">📡 Electronics Department</h4>
+      <p class="text-sm text-gray-200">ইলেকট্রনিক্স মূলত সেমিকন্ডাক্টর ডিভাইস, ট্রানজিস্টর এবং ইন্টিগ্রেটেড সার্কিট (IC) ব্যবহার করে সার্কিট ডিজাইন ও বিশ্লেষণ নিয়ে কাজ করে।</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<!-- google map -->
+<section class="w-[90%] mx-auto mt-16 mb-16">
+  <h2 class="bold text-center mb-6 font-[Bebas_Neue] text-4xl text-yellow-600">
+    Our Location
+  </h2>
+  <p class="text-center text-gray-700 mb-6">
+    Cumilla Polytechnic Institute এর সঠিক অবস্থান দেখুন নিচের মানচিত্রে।
+  </p>
+
+  <div class="w-full h-[350px] md:h-[450px] rounded-lg overflow-hidden shadow-lg">
+    <!-- Google Map Embed -->
+    <iframe 
+      class="w-full h-full"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3660.6466347081428!2d91.13693640000002!3d23.4371287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37547e82f28ad7b3%3A0xbb462181ba463bc9!2sCumilla%20Polytechnic%20Institute%20(CPI)!5e0!3m2!1sen!2sbd!4v1760981623032!5m2!1sen!2sbd" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+
+
+ <!--  Footer Section -->
+<footer class="bg-[#0f1624] text-gray-300 py-10 mt-16">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+    
+    <!-- Left: Logo  -->
+    <div class="flex items-start space-x-4">
+      <img src="img/cpi.jpg" alt="Institute Logo" class="w-12 h-12 object-contain rounded-full">
+      <div>
+        <h2 class="text-xl font-semibold text-white">Cumilla Polytechnic Institute</h2>
+        <p class="text-sm mt-2 leading-relaxed text-gray-400">
+           Cumilla Polytechnic Institute is one of the leading technical institutions in Bangladesh.
+        </p>
+      </div>
+    </div>
+
+    <!-- Middle: Quick Links -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-blue-400 transition">Home</a></li>
+        <li><a href="Others-pages/About/about.html" class="hover:text-blue-400 transition">About Us</a></li>
+        <li><a href="Others-pages/Result/result.html" class="hover:text-blue-400 transition">Result</a></li>
+        <li><a href="Others-pages/Gallery/gallery.html" class="hover:text-blue-400 transition">Gallery</a></li>
+        <li><a href="Others-pages/Contact/contact.html" class="hover:text-blue-400 transition">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Right: Contact Info -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Contact Info</h3>
+      <ul class="space-y-3">
+        <li class="flex items-center space-x-3">
+          <i class="fa-solid fa-location-dot text-orange-500"></i>
+          <span>Kotbari, Cumilla, Bangladesh, 3503</span>
+        </li>
+        <!-- Email -->
+    <div class="flex items-center gap-2 min-w-[200px]">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8"/>
+        <rect x="3" y="5" width="18" height="14" rx="2"/>
+      </svg>
+      <a href="mailto:cumillapolytechnicinstitute@gmail.com" class="hover:underline truncate">
+        cumillapolytechnicinstitute@gmail.com
+      </a>
+    </div>
+
+        <!-- Facebook -->
+    <div class="flex items-center gap-2 min-w-[200px]">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M22 12.07C22 6.48 17.52 2 11.93 2 6.34 2 2 6.48 2 12.07 2 17.05 5.66 21.22 10.44 21.98v-7.02H8.14v-2.89h2.3V9.09c0-2.28 1.36-3.54 3.44-3.54.99 0 2.03.18 2.03.18v2.23h-1.14c-1.12 0-1.47.7-1.47 1.42v1.69h2.5l-.4 2.89h-2.1v7.02C18.34 21.22 22 17.05 22 12.07z"/>
+      </svg>
+      <a href="https://facebook.com/cumillapoly.gov.bd" target="_blank" rel="noopener" class="hover:underline truncate">
+        facebook.com/cumillapoly.gov.bd
+      </a>
+    </div>
+
+        <!-- LinkedIn -->
+    <div class="flex items-center gap-2 min-w-[200px]">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-blue-700" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.45 20.45h-3.6v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.07 1.4-2.07 2.85v5.5h-3.6V9h3.45v1.56h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.55v6.19zM5.34 7.43a2.09 2.09 0 1 1 0-4.18 2.09 2.09 0 0 1 0 4.18zM7.14 20.45H3.54V9h3.6v11.45z"/>
+      </svg>
+      <a href="https://www.linkedin.com/school/cumillapolytechnicinstitute/?originalSubdomain=bd" target="_blank" rel="noopener" class="hover:underline truncate">
+        linkedin.com/cumillapolytechnicinstitute
+      </a>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom line -->
+  <div class="mt-10 border-t border-gray-700 pt-4 text-center text-sm text-gray-400">
+    © Cumilla Polytechnic Institute — All rights reserved
+  </div>
+</footer>
+
+<!-- Font Awesome CDN -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+
+
+
+</html>
+
+
+
+
